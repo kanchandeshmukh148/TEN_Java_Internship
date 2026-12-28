@@ -1,0 +1,21 @@
+package com.example;
+
+public abstract class Employee implements Payable{
+	
+	 private int employeeId;
+	    private String name;
+
+	    public Employee(int employeeId, String name) {
+	        this.employeeId = employeeId;
+	        this.name = name;
+	    }
+
+	    public int getEmployeeId() {
+	        return employeeId;
+	    }
+
+	    public String getName() {
+	        return name;
+	    }
+
+}
